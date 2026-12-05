@@ -1,6 +1,6 @@
 # Project 2: Automatic Trash Can
 
-## 1. Summary & Requirements
+## 1. Summary
 
 - **Team members:**
   - Warankron Raktapongpaisal 6809098660080
