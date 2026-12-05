@@ -10,14 +10,14 @@
 
 ## 2. Safety & Risk Management
 
-- **Power source and operating voltage:** [Specify the supply and voltage.]
-- **Safety precautions:** [Describe precautions for wiring, soldering, moving parts, and testing.]
+- **Power source and operating voltage:**  5V Batteries
+- **Safety precautions:** The copper wire is out in the open, so watch out for short circuit when handling.
 - **Identified risks and mitigations:**
   | Risk | Possible consequence | Prevention or mitigation |
   | :--- | :--- | :--- |
-  | [e.g., short circuit] | [What could happen?] | [How will you reduce the risk?] |
-  | [e.g., moving lid/pinch point] | [What could happen?] | [How will you reduce the risk?] |
-- **Stop conditions:** [List signs that mean testing should stop immediately.]
+  | Short Circuit | Broken copper paths | handle with care and coat the surface if possible |
+  | Motor breaks | Lid doesn't open | place correctly and don't over-voltage |
+- **Stop conditions:** Sparks or too hot
 
 ## 3. System Design
 
@@ -31,17 +31,17 @@
   | [Actuator / motor / servo] | [What it moves] | [Model] |
   | [Power source] | [Powers the system] | [Voltage/current rating] |
 
-## 4. Schematics, PCB & Enclosure
+## 4. Schematics, PCB, SPICE
 
 - **Circuit schematic:** [Add image or link, e.g. `img/schematic.png`.]
 - **PCB design:** [Add board layout, fabrication files, or a link to them.]
-- **PCB fabrication and assembly notes:** [Describe the board material, etching/fabrication process, soldering, and inspection.]
+- **PCB fabrication and assembly notes:** Etching by hand on one layer copper board with heat to attach photo paper.
 - **Enclosure/mechanical design:** [Add drawing, dimensions, or CAD files.]
 - **Design files:** [List filenames and explain which tool or version was used.]
 
 ## 5. Bill of Materials (BOM)
 
-| Identifier | Component and specification | Quantity | Source / datasheet | Cost |
+| Name | Component and specification | Quantity | Source / datasheet | Cost |
 | :---: | :--- | :---: | :--- | :---: |
 | [U1] | [Part number and important ratings] | [#] | [Link] | [Currency/amount] |
 | [S1] | [Part number and important ratings] | [#] | [Link] | [Currency/amount] |
@@ -105,10 +105,6 @@
 - **[Team member]:** [Design, coding, PCB, assembly, testing, documentation, etc.]
 - **[Team member]:** [Design, coding, PCB, assembly, testing, documentation, etc.]
 
-## 12. References
-
-- [Datasheet, tutorial, paper, or other source — include title and URL.]
-- [Additional source]
 
 ---
 
