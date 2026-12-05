@@ -7,8 +7,8 @@
 - **Project revision:** [e.g., v1.0]
 - **Date:** [date]
 - **Team members:**
-  - [Name, student ID, role]
-  - [Name, student ID, role]
+  - [Warankron Raktapongpaisal]
+  - [Wuttiworakij Tubtim 6809098660136]
 - **Project summary:** [What does the automatic trash can do? Who is it for?]
 - **Problem addressed:** [What problem does it solve?]
 - **Accepted requirements:**
