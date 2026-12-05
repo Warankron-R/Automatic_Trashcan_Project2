@@ -7,11 +7,6 @@
   - Wuttiworakij Tubtim 6809098660136
 - **Project summary:** Its made to open trashcans
 - **Problem addressed:** Hands are full and can't open trashcan
-- **Accepted requirements:**
-  - [Requirement 1]
-  - [Requirement 2]
-  - [Requirement 3]
-- **Success criteria:** [How will you decide that the project works?]
 
 ## 2. Safety & Risk Management
 
