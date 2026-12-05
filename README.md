@@ -21,15 +21,15 @@
 
 ## 3. System Design
 
-- **How it works:** [Describe what happens from detecting a person to opening and closing the lid.]
-- **Block diagram:** [Add or link your block diagram.]
+- **How it works:** When The sensor detects an object in front of it, the servo will activate and push up a made shift lid, which in turn has a rubber band to bring the lid back down to the original position.
+- **Diagram:** Detects Object --> Servo activates --> Move lid up --> Back down with rubber band.
 - **Main components:**
   | Component | Purpose | Model / rating |
   | :--- | :--- | :--- |
-  | [Controller] | [What it does] | [Model] |
-  | [Sensor] | [What it detects] | [Model] |
-  | [Actuator / motor / servo] | [What it moves] | [Model] |
-  | [Power source] | [Powers the system] | [Voltage/current rating] |
+  | Controller | Regulates The Voltage |  ATtiny13A Microcontroller |
+  | Sensor | Detects Object In Front Of It | HC-SR04 Ultrasonic Sensor |
+  | Servo | Pushing The Lid Up | Micro Servo Motor |
+  | Power Source | Powers The System | 5V Batteries |
 
 ## 4. Schematics, PCB, SPICE
 
@@ -41,13 +41,15 @@
 
 ## 5. Bill of Materials (BOM)
 
-| Name | Component and specification | Quantity | Source / datasheet | Cost |
+| Identifier | Component and specification | Quantity | Source / datasheet | Cost |
 | :---: | :--- | :---: | :--- | :---: |
-| [U1] | [Part number and important ratings] | [#] | [Link] | [Currency/amount] |
-| [S1] | [Part number and important ratings] | [#] | [Link] | [Currency/amount] |
-| [M1] | [Part number and important ratings] | [#] | [Link] | [Currency/amount] |
-
-**Estimated total cost:** [Currency and amount]
+| U1 | ATtiny13A Microcontroller | 1 | [Link] | 35 Baht |
+| U2 | HC-SR04 Ultrasonic Sensor | 1 | [Link] | 85 Baht |
+| [M1] | Micro Servo Motor  | 1 | [Link] | 45 Baht |
+| LED1 | 5V LED Strip | [#] | [Link] | 35 Baht |
+| SW1 | Push Button Switch | [#] | [Link] | 10 Baht |
+| PCB1 | PCB Board | [#] | [Link] | 50 Baht |
+**Estimated total cost:** 260 Baht
 
 ## 6. Engineering Calculations
 
@@ -61,9 +63,10 @@
 ## 7. Construction & Implementation
 
 - **Build steps:**
-  1. [Step 1]
-  2. [Step 2]
-  3. [Step 3]
+  1. Wire all parts correctly
+  2. Test for errors
+  3. place in Trashcan
+  4. Secure components in place
 - **Controller/code:** [Describe the software, libraries, and how to upload or run it. Link code files in this repository.]
 - **Construction photographs:**
   - PCB: [Add image/link]
