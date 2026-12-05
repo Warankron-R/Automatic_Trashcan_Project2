@@ -16,7 +16,7 @@
   | Risk | Possible consequence | Prevention or mitigation |
   | :--- | :--- | :--- |
   | Short Circuit | Broken copper paths | handle with care and coat the surface if possible |
-  | Motor breaks | Lid doesn't open | place correctly and don't over-voltage |
+  | micro servo breaks | Lid doesn't open | place correctly and don't over-voltage |
 - **Stop conditions:** Sparks or too hot
 
 ## 3. System Design
@@ -94,16 +94,16 @@
 
 ## 10. Operating Instructions & Maintenance
 
-- **Startup:** [Explain how to power on and use the device.]
-- **Normal operation:** [Explain detection, lid movement, and closing behavior.]
+- **Startup:** Hit the Switch button to turn on.
+- **Normal operation:** servo arm push 
 - **Shutdown:** [Explain how to turn it off safely.]
 - **Maintenance:** [Cleaning, battery replacement, inspection, or other upkeep.]
 - **Limitations and warnings:** [State operating limits and anything users should avoid.]
 
 ## 11. Individual Contributions
 
-- **[Team member]:** [Design, coding, PCB, assembly, testing, documentation, etc.]
-- **[Team member]:** [Design, coding, PCB, assembly, testing, documentation, etc.]
+- **Warankron Raktapongpaisal:** Designed PCB, PCB assembly, testing, documenting
+- **Wuttiworakij Tubtim:** Designed Schematic, PCB etching, testing, documenting
 
 
 ---
