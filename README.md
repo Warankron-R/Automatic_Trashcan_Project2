@@ -5,8 +5,8 @@
 - **Team members:**
   - Warankron Raktapongpaisal 6809098660080
   - Wuttiworakij Tubtim 6809098660136
-- **Project summary:** [What does the automatic trash can do? Who is it for?]
-- **Problem addressed:** [What problem does it solve?]
+- **Project summary:** Its made to open trashcans
+- **Problem addressed:** Hands are full and can't open trashcan
 - **Accepted requirements:**
   - [Requirement 1]
   - [Requirement 2]
