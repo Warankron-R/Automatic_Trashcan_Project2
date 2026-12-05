@@ -1,8 +1,6 @@
 # Project 2: Automatic Trash Can
 
-> **Report template:** Replace the bracketed prompts with your project information. Remove any sections that do not apply. Add photographs and design files to the repository (for example, in an `img/` folder), then link them below. Do not copy example measurements or claims from another project—record your own design and test results.
-
-## 1. Project Summary & Requirements
+## 1. Summary & Requirements
 
 - **Project revision:** [e.g., v1.0]
 - **Date:** [date]
