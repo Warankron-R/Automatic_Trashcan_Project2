@@ -37,7 +37,8 @@
 
 - **PCB design:** <img width="577" height="792" alt="PCB_Design" src="https://github.com/user-attachments/assets/96debb8b-c732-4b2a-b429-47cb10bf1404" />
 
-- **PCB fabrication and assembly notes:** <img width="1108" height="1477" alt="31569" src="https://github.com/user-attachments/assets/17abf276-f59d-46b7-856b-e37c8085849e" />
+- **PCB fabrication and assembly notes:** <img width="1477" height="1108" alt="image" src="https://github.com/user-attachments/assets/d5e06a78-b8c2-440c-a3c2-439053df1877" />
+
 Etching by hand on one layer copper board with heat to attach photo paper.
 - **Enclosure/mechanical design:** <img width="857" height="807" alt="image" src="https://github.com/user-attachments/assets/6aaa0bde-8843-4635-9d29-606484757772" />
 
@@ -124,10 +125,15 @@ The PCB traces and wires must be able to handle the current required by the conn
   3. place in Trashcan
   4. Secure components in place
 - **Construction photographs:**
-  - PCB: [Add image/link]
-  - Wiring: [Add image/link]
-  - Enclosure and mechanism: [Add image/link]
-  - Finished project: [Add image/link]
+  - PCB: <img width="1108" height="1477" alt="31569" src="https://github.com/user-attachments/assets/70e3e86d-60dd-4dc9-a951-dbb03180829e" />
+
+  - Wiring: <img width="1477" height="1108" alt="image" src="https://github.com/user-attachments/assets/b06b465d-f7c2-4a84-9721-ac11b8147189" />
+
+  - Enclosure and mechanism: <img width="1108" height="1477" alt="image" src="https://github.com/user-attachments/assets/0cc9cc0d-f4c5-411e-9614-4983d5bcbf33" />
+
+  - Finished project: <img width="1108" height="1477" alt="image" src="https://github.com/user-attachments/assets/e2deaa7c-20ef-4eb8-9774-2b4416df39db" />
+
+
 - **Build issues and changes:** Changed switch button to switch since its easier to build around
 
 ## 8. Test Evidence & Measurements
@@ -136,13 +142,16 @@ The PCB traces and wires must be able to handle the current required by the conn
 
 | Test | Setup / conditions | Expected result | Actual result | Pass / fail |
 | :--- | :--- | :--- | :--- | :--- |
-| [Detection test] | [Distance, lighting, etc.] | [Expected behavior] | [Observed behavior] | [Pass/fail] |
-| [Lid opening test] | [Load or conditions] | [Expected behavior] | [Observed behavior] | [Pass/fail] |
-| [Lid closing test] | [Delay or conditions] | [Expected behavior] | [Observed behavior] | [Pass/fail] |
-| [Power/runtime test] | [Supply and duration] | [Expected behavior] | [Observed behavior] | [Pass/fail] |
+| Detection test | Place a hand in front of the HC-SC04 sensor | sensor detects the hand | Sensor detects objects in front of the trash can | Pass |
+| Lid opening test | Place a hand within the detection range | servo activates and pushes the lid upward | The servo moves and opens the lid | Pass |
+| Lid closing test | allow the opening mechanism to complete its operation | The rubber band returns the lid to its original position | The lid returns to the closed position using the rubber band | Pass |
+| Power/runtime test | connect the 5v battery supply |The electronic components operate correctly | The system operates using the 5V power supply | Pass |
 
-- **Test photos/video:** [Add links.]
-- **Known limitations:** [What does not work yet, or under what conditions is performance limited?]
+- **Known limitations:**
+    * Detection depends on the distance and position of the user’s hand.
+    * The servo has limited torque and may struggle with a heavy lid.
+    * The rubber band may lose tension after repeated use.
+    * The system requires a stable 5V power supply for reliable operation.
 
 ## 9. Fault Log & Diagnostics
 
