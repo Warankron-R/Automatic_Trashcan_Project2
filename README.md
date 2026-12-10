@@ -157,7 +157,7 @@ The PCB traces and wires must be able to handle the current required by the conn
 
 | Symptom / fault | Diagnostic evidence | Cause | Correction | Retest result |
 | :--- | :--- | :--- | :--- | :--- |
-| [What happened?] | [Measurements or observations] | [Cause, if known] | [What you changed] | [Result] |
+| Push button installation was difficult | The original button was difficult to fit into the enclosure | The button placement made construction more complicated | Changed the push button to a switch because it was easier to install | Passed |
 
 ## 10. Operating Instructions & Maintenance
 
