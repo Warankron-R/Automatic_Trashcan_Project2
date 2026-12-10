@@ -41,7 +41,7 @@
 Etching by hand on one layer copper board with heat to attach photo paper.
 - **Enclosure/mechanical design:** <img width="857" height="807" alt="image" src="https://github.com/user-attachments/assets/6aaa0bde-8843-4635-9d29-606484757772" />
 
-- **Design files:** 
+- **Design files:** "C:\Users\HP\Downloads\Project2 Trash.kicad_sch" and "C:\Users\HP\Desktop\Project2_Trash.kicad_pcb"
 
 ## 5. Bill of Materials (BOM)
 
@@ -59,10 +59,62 @@ Etching by hand on one layer copper board with heat to attach photo paper.
 
 > Show your assumptions, equations, units, and component datasheet limits. Include only calculations relevant to your design.
 
-- **Power supply/current budget:** [Show the expected current draw and verify that the supply and wiring are suitable.]
-- **Sensor range or timing:** [Show how you selected detection distance, delay, or sampling interval.]
-- **Actuator requirements:** [Explain how you checked that the motor/servo can move the lid and handle its load.]
-- **Other calculations:** [Add calculations relevant to your design.]
+- **Power supply/current budget:** The system operates using a 5V DC battery supply.
+
+The main components are:
+
+* ATtiny13A Microcontroller
+* HC-SR04 Ultrasonic Sensor
+* Micro Servo Motor
+
+The total current consumption is calculated using:
+
+I_total = I_controller + I_sensor + I_servo
+
+The power consumption is calculated using:
+
+P = V × I
+
+Where:
+
+* P = Power (W)
+* V = Supply voltage (V)
+* I = Current (A)
+
+The power supply must provide sufficient current for all components, especially the servo motor during operation.
+- **Sensor range or timing:** The HC-SR04 ultrasonic sensor detects objects by sending ultrasonic waves and measuring the echo return time.
+
+The distance is calculated using:
+
+Distance (cm) = (Time × 0.0343) / 2
+
+Where:
+
+* Time = Echo travel time (µs)
+* 0.0343 = Speed of sound (cm/µs)
+* 2 = Divided by 2 because the sound travels to the object and returns.
+
+When an object is detected within the selected detection range, the ATtiny13A activates the servo motor.
+- **Actuator requirements:** The micro servo pushes the trash can lid upward.
+
+The required torque is calculated using:
+
+T = F × r
+
+T = m × g × r
+
+Where:
+
+* T = Torque (N·m)
+* F = Force (N)
+* m = Lid mass (kg)
+* g = Gravitational acceleration (9.81 m/s²)
+* r = Distance from the hinge (m)
+
+The servo must provide enough torque to lift the lid. A rubber band helps return the lid to its original closed position.
+- **Other calculations:** The circuit uses a 5V DC operating voltage. All components share a common ground (GND) to ensure stable signal communication.
+
+The PCB traces and wires must be able to handle the current required by the connected components to reduce the risk of overheating and electrical damage
 
 ## 7. Construction & Implementation
 
