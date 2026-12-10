@@ -43,7 +43,7 @@
 
 | Identifier | Component and specification | Quantity | Source / datasheet | Cost |
 | :---: | :--- | :---: | :--- | :---: |
-| U1 | ATtiny13A Microcontroller | 1 | [Link] | 35 Baht |
+| U1 | ATtiny13A Microcontroller | 1 | [[Link]](https://cdn-reichelt.de/documents/datenblatt/A200/DS_ATTINY13A.pdf) | 35 Baht |
 | U2 | HC-SR04 Ultrasonic Sensor | 1 | [Link] | 85 Baht |
 | [M1] | Micro Servo Motor  | 1 | [Link] | 45 Baht |
 | LED1 | 5V LED Strip | [#] | [Link] | 35 Baht |
