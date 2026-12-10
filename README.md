@@ -33,11 +33,15 @@
 
 ## 4. Schematics, PCB, SPICE
 
-- **Circuit schematic:** [Add image or link, e.g. `img/schematic.png`.]
-- **PCB design:** [Add board layout, fabrication files, or a link to them.]
-- **PCB fabrication and assembly notes:** Etching by hand on one layer copper board with heat to attach photo paper.
-- **Enclosure/mechanical design:** [Add drawing, dimensions, or CAD files.]
-- **Design files:** [List filenames and explain which tool or version was used.]
+- **Circuit schematic:** <img width="820" height="716" alt="Screenshot 2026-12-10 160720" src="https://github.com/user-attachments/assets/8186d393-bd2f-4570-a395-164855de6d19" />
+
+- **PCB design:** <img width="577" height="792" alt="PCB_Design" src="https://github.com/user-attachments/assets/96debb8b-c732-4b2a-b429-47cb10bf1404" />
+
+- **PCB fabrication and assembly notes:** <img width="1108" height="1477" alt="31569" src="https://github.com/user-attachments/assets/17abf276-f59d-46b7-856b-e37c8085849e" />
+Etching by hand on one layer copper board with heat to attach photo paper.
+- **Enclosure/mechanical design:** <img width="857" height="807" alt="image" src="https://github.com/user-attachments/assets/6aaa0bde-8843-4635-9d29-606484757772" />
+
+- **Design files:** 
 
 ## 5. Bill of Materials (BOM)
 
