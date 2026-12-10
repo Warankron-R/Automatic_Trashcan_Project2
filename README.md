@@ -46,9 +46,9 @@
 | U1 | ATtiny13A Microcontroller | 1 | [[Link]](https://cdn-reichelt.de/documents/datenblatt/A200/DS_ATTINY13A.pdf) | 35 Baht |
 | U2 | HC-SR04 Ultrasonic Sensor | 1 | [Link] | 85 Baht |
 | [M1] | Micro Servo Motor  | 1 | [Link] | 45 Baht |
-| LED1 | 5V LED Strip | [#] | [Link] | 35 Baht |
-| SW1 | Push Button Switch | [#] | [Link] | 10 Baht |
-| PCB1 | PCB Board | [#] | [Link] | 50 Baht |
+| LED1 | 5V LED Strip | 1 | [Link] | 35 Baht |
+| SW1 | Push Button Switch | 1 | [Link] | 10 Baht |
+| PCB1 | PCB Board | 1 | [Link] | 50 Baht |
 **Estimated total cost:** 260 Baht
 
 ## 6. Engineering Calculations
@@ -99,9 +99,9 @@
 
 - **Startup:** Hit the Switch button to turn on.
 - **Normal operation:** servo arm push 
-- **Shutdown:** [Explain how to turn it off safely.]
-- **Maintenance:** [Cleaning, battery replacement, inspection, or other upkeep.]
-- **Limitations and warnings:** [State operating limits and anything users should avoid.]
+- **Shutdown:** Hit the off swtich
+- **Maintenance:** Replace battery when LED is off when switched on
+- **Limitations and warnings:** Can only open and close not much else
 
 ## 11. Individual Contributions
 
@@ -111,4 +111,3 @@
 
 ---
 
-**Before submitting:** Replace all bracketed prompts, verify measurements and units, check that image links work, and make sure the report describes what you actually built and tested.
