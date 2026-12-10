@@ -44,11 +44,11 @@
 | Identifier | Component and specification | Quantity | Source / datasheet | Cost |
 | :---: | :--- | :---: | :--- | :---: |
 | U1 | ATtiny13A Microcontroller | 1 | [[Link]](https://cdn-reichelt.de/documents/datenblatt/A200/DS_ATTINY13A.pdf) | 35 Baht |
-| U2 | HC-SR04 Ultrasonic Sensor | 1 | [Link] | 85 Baht |
-| [M1] | Micro Servo Motor  | 1 | [Link] | 45 Baht |
-| LED1 | 5V LED Strip | 1 | [Link] | 35 Baht |
-| SW1 | Push Button Switch | 1 | [Link] | 10 Baht |
-| PCB1 | PCB Board | 1 | [Link] | 50 Baht |
+| U2 | HC-SR04 Ultrasonic Sensor | 1 | [[[Link]]](https://www.handsontec.com/dataspecs/HC-SR04-Ultrasonic.pdf)| 85 Baht |
+| [M1] | Micro Servo Motor  | 1 | [[Link]](https://handsontec.com/dataspecs/motor_fan/SG90-Servo.pdf) | 45 Baht |
+| LED1 | 5V LED Strip | 1 | [[Link]](https://www.handsontec.com/dataspecs/WS2812%20LED%20Strip.pdf) | 35 Baht |
+| SW1 | Push Button Switch | 1 | [[Link]](https://components101.com/switches/push-button) | 10 Baht |
+| PCB1 | PCB Board | 1 | 50mm x 69mm One layer | 50 Baht |
 **Estimated total cost:** 260 Baht
 
 ## 6. Engineering Calculations
@@ -67,13 +67,12 @@
   2. Test for errors
   3. place in Trashcan
   4. Secure components in place
-- **Controller/code:** [Describe the software, libraries, and how to upload or run it. Link code files in this repository.]
 - **Construction photographs:**
   - PCB: [Add image/link]
   - Wiring: [Add image/link]
   - Enclosure and mechanism: [Add image/link]
   - Finished project: [Add image/link]
-- **Build issues and changes:** [Describe what changed from the original design and why.]
+- **Build issues and changes:** Changed switch button to switch since its easier to build around
 
 ## 8. Test Evidence & Measurements
 
@@ -99,7 +98,7 @@
 
 - **Startup:** Hit the Switch button to turn on.
 - **Normal operation:** servo arm push 
-- **Shutdown:** Hit the off swtich
+- **Shutdown:** Hit the off switch
 - **Maintenance:** Replace battery when LED is off when switched on
 - **Limitations and warnings:** Can only open and close not much else
 
