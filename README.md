@@ -172,6 +172,105 @@ The PCB traces and wires must be able to handle the current required by the conn
 - **Warankron Raktapongpaisal:** Designed PCB, PCB assembly, testing, documenting
 - **Wuttiworakij Tubtim:** Designed Schematic, PCB etching, testing, documenting
 
+## 12. Codes on VScode
 
----
+### PlatformIO Configuration
+
+```ini
+platform = espressif32
+board = esp32doit-devkit-v1
+framework = arduino
+monitor_speed = 115200
+lib_deps =
+    madhephaestus/ESP32Servo
+```
+## ESP32 Source Code
+```cpp
+#include <Arduino.h>
+#include <ESP32Servo.h>
+
+// Pin definitions
+const int TRIG_PIN = 5;
+const int ECHO_PIN = 18;
+const int SERVO_PIN = 13;
+
+// Distance threshold in centimeters
+const int DISTANCE_THRESHOLD = 15;
+
+// Timing constants in milliseconds
+const unsigned long RETURN_DELAY_MS = 1000; // Wait 1 second before returning to 0 degrees
+const unsigned long PING_INTERVAL_MS = 100;
+
+Servo myServo;
+bool isOpen = false;
+unsigned long lastInRangeTime = 0;
+
+float getDistanceCM() {
+  // Ensure the trigger pin is LOW
+  digitalWrite(TRIG_PIN, LOW);
+  delayMicroseconds(2);
+
+  // Send a 10-microsecond HIGH pulse to trigger a measurement
+  digitalWrite(TRIG_PIN, HIGH);
+  delayMicroseconds(10);
+  digitalWrite(TRIG_PIN, LOW);
+
+  // Read the echo pulse duration (30 ms timeout is approximately 500 cm)
+  long duration = pulseIn(ECHO_PIN, HIGH, 30000);
+
+  // Calculate distance: (duration * speed of sound, 0.0343 cm/us) / 2
+  return (duration * 0.0343f) / 2.0f;
+}
+
+void setup() {
+  Serial.begin(115200);
+
+  // Configure the ultrasonic sensor pins
+  pinMode(TRIG_PIN, OUTPUT);
+  pinMode(ECHO_PIN, INPUT);
+
+  // Allow ESP32Servo to allocate timers
+  ESP32PWM::allocateTimer(0);
+  ESP32PWM::allocateTimer(1);
+  ESP32PWM::allocateTimer(2);
+  ESP32PWM::allocateTimer(3);
+
+  // Configure a standard 50 Hz signal and SG90 pulse widths (500-2400 us)
+  myServo.setPeriodHertz(50);
+  myServo.attach(SERVO_PIN, 500, 2400);
+
+  // Start at 0 degrees
+  myServo.write(0);
+  delay(500);
+}
+
+void loop() {
+  float d1 = getDistanceCM();
+  delay(30);
+  float d2 = getDistanceCM();
+  unsigned long now = millis();
+
+  bool validHit = (d1 > 2.0f && d1 <= DISTANCE_THRESHOLD) &&
+                  (d2 > 2.0f && d2 <= DISTANCE_THRESHOLD);
+
+  Serial.print("Distance: ");
+  Serial.print(d2);
+  Serial.println(" cm");
+
+  if (validHit) {
+    lastInRangeTime = now;
+    if (!isOpen) {
+      myServo.write(90); // Move to 90 degrees
+      isOpen = true;
+    }
+  } else if (isOpen && (now - lastInRangeTime >= RETURN_DELAY_MS)) {
+    myServo.write(0); // Return to 0 degrees after 1 second out of range
+    isOpen = false;
+  }
+
+  delay(PING_INTERVAL_MS);
+}
+```
+ 
+  ---
 
